@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Elegant scrollbars for deep custom layout panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+/* --- GEOMETRIC BALANCE DESIGN SYSTEM ACCENTS --- */
+
+/* Tech-style corner brackets */
+.geom-corners {
+  position: relative;
+}
+.geom-corners::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid var(--color-cyan-500);
+  border-left: 2px solid var(--color-cyan-500);
+  pointer-events: none;
+}
+.geom-corners::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 8px;
+  height: 8px;
+  border-bottom: 2px solid var(--color-violet-500);
+  border-right: 2px solid var(--color-violet-500);
+  pointer-events: none;
+}
+
+/* Violet theme corners */
+.geom-corners-violet {
+  position: relative;
+}
+.geom-corners-violet::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid var(--color-violet-500);
+  border-left: 2px solid var(--color-violet-500);
+  pointer-events: none;
+}
+.geom-corners-violet::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 8px;
+  height: 8px;
+  border-bottom: 2px solid var(--color-fuchsia-500);
+  border-right: 2px solid var(--color-fuchsia-500);
+  pointer-events: none;
+}
+
+/* Crisp diagonal divider line with geometric node */
+.geom-diagonal-divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 1.5rem 0;
+}
+.geom-diagonal-divider::before {
+  content: '';
+  flex-grow: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--color-slate-800));
+}
+.geom-diagonal-divider::after {
+  content: '';
+  flex-grow: 1;
+  height: 1px;
+  background: linear-gradient(to left, transparent, var(--color-slate-800));
+}
+.geom-diagonal-node {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  color: var(--color-slate-600);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+/* Offset geometric border-shadow decoration */
+.geom-offset-card {
+  position: relative;
+}
+.geom-offset-card-shadow {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--color-slate-800);
+  border-radius: inherit;
+  transform: translate(4px, 4px);
+  pointer-events: none;
+  z-index: -1;
+  background: rgba(15, 23, 42, 0.2);
+}
+
+/* Diagonal stripe background pattern */
+.geom-stripes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(148, 163, 184, 0.03),
+    rgba(148, 163, 184, 0.03) 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+

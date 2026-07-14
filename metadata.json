@@ -1,0 +1,6 @@
+{
+  "name": "Glitch AI Hub",
+  "description": "A streamlined platform to generate AI copy drafts utilizing server-side Gemini and host APK files for mobile distribution with live version logs, download tracking, and interactive dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
